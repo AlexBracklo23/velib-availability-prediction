@@ -33,6 +33,9 @@ temporal validation and model evaluation.
   and neighbouring stations provide?
 - Does forecasting performance vary across different station types?
 
+For the academic background and previous research motivating
+this project, see the [Literature Review](docs/literature_review.md).
+
 ## Key Findings
 
 - Residual learning combined with historical occupancy features
@@ -142,6 +145,10 @@ low-availability stations (5.6%) and moderate-to-low availability
 stations (5.3%).
 
 ![Model performance by station cluster](results/figures/model_performance_by_cluster.png)
+
+For a detailed interpretation of the findings, methodological
+limitations and future research opportunities, see the
+[Discussion and Conclusion](docs/discussion_and_conclusion.md).
 
 ## Repository Structure
 
