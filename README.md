@@ -223,6 +223,24 @@ Full reproduction requires access to the original input data.
 Aggregated evaluation results and generated figures are included
 in the repository.
 
+### Data Sources and Attribution
+
+- **Vélib station availability:** Historical station-status data
+  collected by the author in 2024 using the
+  [Vélib Métropole GBFS API](https://www.velib-metropole.fr/donnees-open-data-gbfs-du-service-velib-metropole).
+
+- **Station location data:** [Vélib Métropole — Paris Open Data](https://opendata.paris.fr/explore/dataset/velib-emplacement-des-stations/),
+  published under the Open Database License (ODbL).
+
+- **Weather data:** [Weather Data Provided by Visual Crossing](https://www.visualcrossing.com/).
+
+Third-party raw datasets are not distributed with this repository
+and remain subject to their respective licensing conditions.
+
+To reproduce the analysis, place the original input files in
+`data/raw/`. The data preparation notebook automatically converts
+the occupancy CSV into Parquet format when necessary.
+
 ## Limitations
 
 - The observation period covers selected dates in 2024 rather
