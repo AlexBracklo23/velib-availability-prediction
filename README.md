@@ -263,3 +263,11 @@ Alexander Bracklo
 
 Interests: Urban Data Science, Smart Cities, Geospatial Analytics
 and Machine Learning.
+
+## License
+
+The original source code is released under the
+[MIT License](LICENSE).
+
+Third-party datasets are not covered by this software license
+and remain subject to their respective licensing conditions.
